@@ -62,3 +62,8 @@ ss
 # Stray build output that was committed by accident
 frontend/out.css
 frontend/test.html
+
+# Docker (local overrides and exported image tarballs)
+docker-compose.override.yml
+compose.override.yml
+*.tar

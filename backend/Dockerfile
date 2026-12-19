@@ -26,6 +26,8 @@ RUN npm ci --omit=dev && npm cache clean --force
 
 COPY --from=build /app/dist ./dist
 
+RUN mkdir -p /app/uploads && chown node:node /app/uploads 
+
 # Never run as root, and use the image's existing unprivileged user.
 USER node
 

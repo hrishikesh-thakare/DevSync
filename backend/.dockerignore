@@ -6,3 +6,11 @@ uploads
 .env.*
 !.env.example
 tsconfig.tsbuildinfo
+.git
+.gitignore
+.vscode
+.idea
+*.md
+Dockerfile*
+.dockerignore
+*.tar
